@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📱 圓夢計畫實作站 - 行動專用</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            /* 限制最大寬度以模擬手機體驗 */
+            max-width: 500px; 
+            margin: 0 auto;
+            border-left: 1px solid #ccc;
+            border-right: 1px solid #ccc;
+            min-height: 100vh; /* 確保內容區塊至少佔滿一整個視窗高度 */
+        }
+        header {
+            background-color: #4CAF50; /* 網站主要色 */
+            color: white;
+            padding: 15px 10px;
+            text-align: center;
+            font-size: 1.5em;
+            position: sticky; /* 讓標題固定在頂部 */
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #333;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            font-size: 1em;
+        }
+        .container {
+            padding: 20px 10px;
+        }
+        h2 {
+            color: #4CAF50;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        圓夢計畫行動站 🌟
+    </header>
+
+    <nav>
+        <a href="#video">影片搜尋</a>
+        <a href="#learn">學習記錄</a>
+        <a href="#links">免費資源</a>
+        <a href="#dream">圓夢區</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="video">
+            <h2>🎬 影片搜尋與實作指引</h2>
+            <p>在這裡您可以搜尋所需的實作影片，並依階段進行學習。</p>
+
+            <form action="https://www.youtube.com/results" method="GET" target="_blank" style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <input type="text" name="search_query" placeholder="請輸入影片關鍵字..." required style="flex-grow: 1; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                <button type="submit" style="background-color: #FF0000; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer;">YouTube 搜尋</button>
+            </form>
+
+            <hr style="border-top: 1px dashed #ccc;">
+            
+            <h3>🔍 分階段實作影片搜尋</h3>
+            <p>點擊按鈕，可以根據您的實作階段，自動帶入相關的關鍵字進行搜尋，幫助您更有條理地學習。</p>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <button onclick="stageSearch('專案概念發想 影片教學')" class="stage-button">階段 1: 概念發想</button>
+                <button onclick="stageSearch('專案初步模擬 實作影片')" class="stage-button">階段 2: 初步模擬</button>
+                <button onclick="stageSearch('專案成果驗證 影片教學')" class="stage-button">階段 3: 成果驗證</button>
+                <button onclick="stageSearch('商業化模式分析 案例影片')" class="stage-button">階段 4: 商業分析</button>
+            </div>
+<style>
+                .stage-button {
+                    background-color: #007bff; /* 藍色按鈕 */
+                    color: white;
+                    border: none;
+                    padding: 8px 12px;
+                    border-radius: 5px;
+                    cursor: pointer;
+                    flex-grow: 1; /* 讓按鈕平均分配寬度 */
+                    min-width: 45%; /* 確保在手機上有兩欄顯示 */
+                }
+                .stage-button:hover {
+                    background-color: #0056b3;
+                }
+            </style>
+            
+            <script>
+                // 這個函數會接收一個關鍵字，並自動開啟 YouTube 搜尋頁面
+                function stageSearch(keyword) {
+                    // 這裡組合了 YouTube 的搜尋網址，並將關鍵字編碼後放入
+                    window.open('https://www.youtube.com/results?search_query=' + encodeURIComponent(keyword), '_blank');
+                }
+            </script>
+</section>
+
+        <hr>
+
+        <section id="learn">
+            <h2>📝 記錄、模擬與學習</h2>
+           <p>在這裡，您可以直接記錄您的實作進度、模擬細節和參考的歷史資料。所有記錄都會安全地儲存在您的 Google 試算表中。</p>
+
+            <div style="border: 1px solid #ddd; padding: 5px; border-radius: 5px; background-color: white;">
+                                           
+<iframe  src="https://docs.google.com/forms/d/e/1FAIpQLSePvxaUk4kvHaTXXWMjZioIsUGcArIn7DaaeD3wfSMEu5K5Cg/viewform?embedded=true" width="640" height="915" frameborder="0" marginheight="0" marginwidth="0">載入中…</iframe>
+                
+                </div>
+            </section>
+
+        <hr>
+        
+        <section id="links">
+            <h2>🔗 免費資源連結（AI, API, 模擬平台）</h2>
+
+ <hr>
+            
+            <h3>🛠️ 常用免費工具連結</h3>
+            <p>這裡列出您可以免費使用的 AI、API 及模擬平台資源，幫助您加速圓夢計畫實作。</p>
+
+            <ul style="list-style-type: '👉 '; padding-left: 20px;">
+                <li><a href="https://colab.research.google.com/" target="_blank" style="color: #007bff; text-decoration: none;">**Google Colab**</a>：免費的雲端 Python 筆記本，適合 AI 程式實作與模擬。</li>
+                <li><a href="https://huggingface.co/" target="_blank" style="color: #007bff; text-decoration: none;">**Hugging Face**</a>：大量的免費 AI 模型和 API 資源。</li>
+                <li><a href="https://scratch.mit.edu/" target="_blank" style="color: #007bff; text-decoration: none;">**MIT Scratch**</a>：簡單的編程與模擬平台，適合初期概念驗證。</li>
+                <li><a href="https://www.postman.com/pricing/" target="_blank" style="color: #007bff; text-decoration: none;">**Postman (免費方案)**</a>：API 測試與模擬工具。</li>
+                <li style="font-weight: bold; color: #4CAF50;">您可以自行替換或增加其他免費資源連結！</li>
+            </ul>
+
+            <hr>
+
+            <h3>🧠 Google 與 AI 知識搜尋</h3>
+            <p>專門在 Google 生態內搜尋與 AI 相關的知識與資源。**（例如：搜尋 "如何使用 OpenAI API"）**</p>
+            
+            <form action="https://www.google.com/search" method="GET" target="_blank" style="display: flex; gap: 10px; margin-bottom: 15px;">
+                <input type="text" name="q" placeholder="請輸入 AI 相關知識關鍵字..." required style="flex-grow: 1; padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                <input type="hidden" name="q" value="AI" id="google-ai-search-prefix">
+                <button type="submit" onclick="appendAISearch()" style="background-color: #f4b400; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer;">Google 搜尋</button>
+            </form>
+            
+            <h3>💬 詢問 ChatGPT 資源</h3>
+            <p>快速引導至 ChatGPT 介面，讓您可以直接提問或分析 AI 知識。</p>
+            <a href="https://chat.openai.com/" target="_blank" style="display: block; text-align: center; padding: 10px; background-color: #10a37f; color: white; border-radius: 5px; text-decoration: none; font-weight: bold;">前往 ChatGPT 提問</a>
+
+            <script>
+                function appendAISearch() {
+                    const searchInput = document.querySelector('#links form input[name="q"]');
+                    const prefixInput = document.getElementById('google-ai-search-prefix');
+                    
+                    // 將用戶輸入的關鍵字與 " AI 知識" 結合，形成更精確的 Google 搜尋
+                    const userQuery = searchInput.value;
+                    prefixInput.value = userQuery + ' AI 知識' ; 
+                }
+            </script>          
+            </section>
+
+        <hr>
+
+        <section id="dream">
+            <h2>🏆 圓夢區：個案成就展示</h2>
+              <p>在這裡上傳您的實作成果，並透過 Line 互動對話框進行商業化模式潛力分析。</p>
+
+            <hr>
+            
+            <h3>📤 個案成果上傳入口</h3>
+            <p>點擊下方按鈕，填寫表單並上傳您的專案成果資料。</p>
+            
+我要上傳我的圓夢個案！
+                       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSePvxaUk4kvHaTXXWMjZioIsUGcArIn7DaaeD3wfSMEu5K5Cg/viewform?embedded=true" width="640" height="915" frameborder="0" marginheight="0" marginwidth="0">載入中…</iframe> 
+                
+            </a>
+            
+            <p style="font-size: 0.9em; color: #555;">(範例連結：https://docs.google.com/forms/d/e/1FAIpQLScf4xxxxxxxxxxxxxxxxxxg/viewform?usp=sf_link)</p>
+            
+            <hr>
+            
+            <h3>💼 商業化模式分析對話框</h3>
+            <p>點擊按鈕，透過 Line 官方帳號啟動對話互動，進行個案成果的商業模式可行性分析。</p>
+            <a href="https://line.me/R/ti/p/@franclare" target="_blank" style="display: block; text-align: center; padding: 15px; background-color: #00C300; color: white; border-radius: 5px; text-decoration: none; font-weight: bold; font-size: 1.1em;">
+                💬 啟動 Line 商業分析互動
+            </a>
+            <p style="text-align: center; margin-top: 10px; font-size: 0.9em; color: #555;">**請確認您已在 Line 官方帳號後台準備好相關的分析互動流程**</p>
+            
+            <hr>
+            
+            <h3>🖼️ 圓夢成果展示</h3>
+            <p>（此區塊需由網站擁有者手動將審核過的成果以圖片或連結方式呈現。）</p>
+            <div style="text-align: center; padding: 10px; border: 1px solid #eee; background-color: #fff;">
+                <p>💡 建議：您可以使用 Google 相簿或另一個簡單的靜態頁面來展示已審核的個案成果。</p>
+            </div>
+</section>
+
+    </div>
+    
+    <a href="https://line.me/R/ti/p/@franclare" target="_blank" style="position: fixed; bottom: 20px; right: 20px; background-color: #00C300; color: white; padding: 10px; border-radius: 50%; box-shadow: 0 4px 8px rgba(0,0,0,0.2); text-decoration: none; font-size: 1.5em;">💬</a>
+
+</body>
+</html>
